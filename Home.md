@@ -15,4 +15,7 @@ Welcome to the KDT_Y_BE_Toy_Project3_DEV wiki!
 커넥션에 성공 했다면
 toyproject 데이터 베이스를 확인 할 수 있습니다.
 
+![image](https://github.com/FC-BE-ToyProject-Team6/KDT_Y_BE_Toy_Project3_DEV/assets/40512982/3d9959a9-3e6b-489d-801a-dd862aeed52b)
+
+
 
